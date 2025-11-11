@@ -1,0 +1,5 @@
+#!/bin/zsh
+
+DIR="${0:a:h}"
+
+python3 $DIR/search.py $*
